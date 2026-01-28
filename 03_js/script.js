@@ -1,41 +1,34 @@
-//Header section 
+
 const root = document.getElementById('root');
+ 
+//Top brand bar
+const brandBar = document.createElement('header');
+brandBar.className = 'brand-bar';
 
-const header = document.createElement('header');
-header.classList.add('header');
+const brandLogo = document.createElement('img');
+brandLogo.src = '04_assets/logo.png';
+brandLogo.alt = 'Chai Culture Logo';
+brandLogo.className = 'brand-logo';
 
-root.appendChild(header);
+const brandTagline = document.createElement('h1');
+brandTagline.textContent = 'Brew the Royal Tradition';
+brandTagline.className = 'brand-tagline';
 
-//Logo 
-const logo = document.createElement('img');
-logo.src = '04_assets/logo.png';
-logo.alt = 'Chai Culture Logo';
-logo.classList.add('logo');
-header.appendChild(logo);
+brandBar.append(brandLogo, brandTagline);
 
-//Tagline
-const tagline = document.createElement('h1');
-tagline.textContent = 'Brew the Royal Tradition';
-tagline.classList.add('tagline');
-header.appendChild(tagline);
+//Hero image section
+const heroSection = document.createElement('section');
+heroSection.className = 'hero';
 
-// Brand description 
-const brandDesc = document.createElement('p');
-brandDesc.textContent = 'Premium instant chai inspired by royal Indian households';
-brandDesc.classList.add('brand-description');
+const heroOverlay = document.createElement('div');
+heroOverlay.className = 'hero-overlay';
 
-root.appendChild(brandDesc);
+const launchLabel= document.createElement('span');
+launchLabel.textContent = 'Launching Soon';
+launchLabel.className = 'launch-label';
 
-//Launching soon 
-const launchingSoon = document.createElement('h2');
-launchingSoon.textContent = 'Launching Soon';
-launchingSoon.classList.add('launching-soon');
-
-root.appendChild(launchingSoon);
-
-//Email signup form 
-const form = document.createElement('form');
-form.classList.add('email-signup');
+const signupForm = document.createElement('form');
+signupForm.className = 'signup-form';
 
 const emailInput = document.createElement('input');
 emailInput.type = 'email';
@@ -46,26 +39,34 @@ const submitBtn = document.createElement('button');
 submitBtn.type = 'submit';
 submitBtn.textContent = 'Notify Me';
 
-form.appendChild(emailInput);
-form.appendChild(submitBtn);
-root.appendChild(form);
+signupForm.append(emailInput, submitBtn);
+heroOverlay.append(launchLabel, signupForm);
+heroSection.append(heroOverlay);
+
+//Brand description
+const descriptionSection = document.createElement('section');
+descriptionSection.className = 'brand-description';
+
+const descriptionText = document.createElement('p');
+descriptionText.textContent =
+  'Chai Culture brings the royal tradition of Indian chai to modern workplaces, blending heritage, warmth, and premium taste.';
+
+descriptionSection.append(descriptionText);
 
 //Social icons section 
-const socialContainer = document.createElement('div');
-socialContainer.classList.add('social-icons');
+const socialSection = document.createElement('section');
+socialSection.className = 'social-icons';
 
-const instagram = document.createElement('a');
-instagram.href = '#';
-instagram.textContent = 'Instagram';
+const socials = ['instagram', 'twitter', 'linkedin'];
 
-const twitter = document.createElement('a');
-twitter.href = '#';
-twitter.textContent = 'Twitter';
+socials.forEach((platform) => {
+    const link = document.createElement('a');
+    link.href = '#';
+    link.className = `social ${platform}`;
+    link.textContent = platform;
+    socialSection.append(link);
+});
 
-const linkedin = document.createElement('a');
-linkedin.href = '#';
-linkedin.textContent = 'Linkedin';
+root.append(brandBar, heroSection, descriptionSection, socialSection);
 
-socialContainer.append(instagram, twitter, linkedin);
-root.appendChild(socialContainer);
 
