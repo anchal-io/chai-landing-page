@@ -18,3 +18,10 @@ const tagline = document.createElement('h1');
 tagline.textContent = 'Brew the Royal Tradition';
 tagline.classList.add('tagline');
 header.appendChild(tagline);
+
+// Brand description 
+const brandDesc = document.createElement('p');
+brandDesc.textContent = 'Premium instant chai inspired by royal Indian households';
+brandDesc.classList.add('brand-description');
+
+root.appendChild(brandDesc);
