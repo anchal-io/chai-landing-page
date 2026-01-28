@@ -5,9 +5,8 @@ const root = document.getElementById('root');
 const brandBar = document.createElement('header');
 brandBar.className = 'brand-bar';
 
-const brandLogo = document.createElement('img');
-brandLogo.src = '04_assets/logo.png';
-brandLogo.alt = 'Chai Culture Logo';
+const brandLogo = document.createElement('h1');
+brandLogo.textContent = 'Chai Culture';
 brandLogo.className = 'brand-logo';
 
 const brandTagline = document.createElement('h1');
@@ -51,20 +50,34 @@ const descriptionText = document.createElement('p');
 descriptionText.textContent =
   'Chai Culture brings the royal tradition of Indian chai to modern workplaces, blending heritage, warmth, and premium taste.';
 
-descriptionSection.append(descriptionText);
+descriptionSection.appendChild(descriptionText);
 
 //Social icons section 
 const socialSection = document.createElement('section');
 socialSection.className = 'social-icons';
 
-const socials = ['instagram', 'twitter', 'linkedin'];
+const icons = [{
+  name: 'Instagram', src: './04_assets/instagram.png',
+  link: '#'
+},{
+  name: 'Twitter', src: './04_assets/twitter.png', link: '#' },{
+  name: 'WhatsApp', src: './04_assets/whatsapp.png', 
+  link: '#' 
+}];
 
-socials.forEach((platform) => {
-    const link = document.createElement('a');
-    link.href = '#';
-    link.className = `social ${platform}`;
-    link.textContent = platform;
-    socialSection.append(link);
+icons.forEach((icon) => {
+    const a = document.createElement('a');
+    a.href = icon.link;
+    a.target = '_blank';
+
+  const img = document.createElement('img');
+  img.src = icon.src;
+  img.alt = icon.name;
+  img.style.width = '28px'; 
+  img.style.height = '28px';
+
+    a.appendChild(img);
+    socialSection.appendChild(a);
 });
 
 root.append(brandBar, heroSection, descriptionSection, socialSection);
