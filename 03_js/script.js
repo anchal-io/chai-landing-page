@@ -25,3 +25,10 @@ brandDesc.textContent = 'Premium instant chai inspired by royal Indian household
 brandDesc.classList.add('brand-description');
 
 root.appendChild(brandDesc);
+
+//Launching soon 
+const launchingSoon = document.createElement('h2');
+launchingSoon.textContent = 'Launching Soon';
+launchingSoon.classList.add('launching-soon');
+
+root.appendChild(launchingSoon);
