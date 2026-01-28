@@ -66,5 +66,6 @@ const linkedin = document.createElement('a');
 linkedin.href = '#';
 linkedin.textContent = 'Linkedin';
 
-socialContainer.appendChild(instagram, twitter, linkedin);
+socialContainer.append(instagram, twitter, linkedin);
 root.appendChild(socialContainer);
+
