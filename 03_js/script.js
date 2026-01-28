@@ -49,3 +49,22 @@ submitBtn.textContent = 'Notify Me';
 form.appendChild(emailInput);
 form.appendChild(submitBtn);
 root.appendChild(form);
+
+//Social icons section 
+const socialContainer = document.createElement('div');
+socialContainer.classList.add('social-icons');
+
+const instagram = document.createElement('a');
+instagram.href = '#';
+instagram.textContent = 'Instagram';
+
+const twitter = document.createElement('a');
+twitter.href = '#';
+twitter.textContent = 'Twitter';
+
+const linkedin = document.createElement('a');
+linkedin.href = '#';
+linkedin.textContent = 'Linkedin';
+
+socialContainer.appendChild(instagram, twitter, linkedin);
+root.appendChild(socialContainer);
