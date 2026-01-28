@@ -32,3 +32,20 @@ launchingSoon.textContent = 'Launching Soon';
 launchingSoon.classList.add('launching-soon');
 
 root.appendChild(launchingSoon);
+
+//Email signup form 
+const form = document.createElement('form');
+form.classList.add('email-signup');
+
+const emailInput = document.createElement('input');
+emailInput.type = 'email';
+emailInput.placeholder = 'Enter your email';
+emailInput.required = true;
+
+const submitBtn = document.createElement('button');
+submitBtn.type = 'submit';
+submitBtn.textContent = 'Notify Me';
+
+form.appendChild(emailInput);
+form.appendChild(submitBtn);
+root.appendChild(form);
