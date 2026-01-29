@@ -206,6 +206,7 @@ input, button {
     min-height: 100vh;
     overflow: hidden;
   }
+  
   .hero-overlay {
      justify-content: flex-start;
     padding-top: 3rem;
@@ -228,7 +229,7 @@ input, button {
     letter-spacing: 0.08em;
      margin-bottom: 0.3em;
   }
-   
+
   .brand-description p {
     padding: 0 1rem;
   }
