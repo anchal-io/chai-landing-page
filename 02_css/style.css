@@ -45,24 +45,6 @@ body {
     margin-left: 0;
 }
 
-
-@media (max-width: 480px) {
-  .brand-bar {
-    padding: 0.8rem 1.2rem;
-  }
-
-  .brand-logo {
-    font-size: 1.2rem;
-    letter-spacing: 0.1em;
-  }
-
-  .brand-tagline {
-    font-size: 0.75rem;
-    letter-spacing: 0.06em;
-  }
-}
-
-
 .hero {
     min-height: 90vh;   
     position: relative;
@@ -72,7 +54,6 @@ body {
     justify-content: center;
     align-items: center;
     margin-bottom: 3.5rem;
-    flex: wrap;
 }
 
 .hero::before {
@@ -102,6 +83,7 @@ body {
   text-align: center;
   z-index: 1;
 }
+
 .launch-label {
     font-size: clamp(2.2rem, 5vw, 3.5rem);
     font-weight: 600;
@@ -154,42 +136,11 @@ input, button {
   background-color: #3a2b1c; 
 }
 
-@media (max-width: 480px){
-   .hero {
-    min-height: 120vh;
-    overflow: hidden;
-  }
-  .hero-overlay {
-     justify-content: flex-start;
-    padding-top: 3rem;
-  }
-  .hero::before {
-    background-position: 90% 80%;
-    background-size: cover;
-  }
- .signup-form {
-    flex-direction: column;
-    width: 100%;
-  }
-
-  .signup-form input,
-   .sighup-form button {
-    width: 100%;
-  }
-}
-
-@media (max-width: 480px) {
-  .launch-label {
-    letter-spacing: 0.08em;
-     margin-bottom: 0.3em;
-  }
-}
-
 .brand-description {
-  background: linear-gradient(to bottom, rgba(246,239,227,0.9), #f6efe3 100%);
+  border-top: 1px solid rgba(198, 161, 91, 0.25);
   padding: 3.5rem 2rem 2.5rem;
   display: block;
-
+  margin-top: 1rem;
 }
 
 .brand-description p {
@@ -202,13 +153,10 @@ input, button {
   text-align: left;
 }
 
-@media (max-width: 480px) {
-  .brand-description p {
-    padding: 0 1rem;
-  }
-}
 
 .social-icons {
+  border-top: 1px solid rgba(198, 161, 91, 0.25);
+  padding-top: 2rem;
   display: flex;
   justify-content: center;
   gap: 1rem;
@@ -233,11 +181,55 @@ input, button {
     gap: 1rem;
     margin-bottom: 2.5rem;
   }
-
   .social-icons a img {
     width: 20px;
     height: 20px;
   }
 }
 
+@media (max-width: 480px) {
+  .brand-bar {
+    padding: 0.8rem 1.2rem;
+  }
 
+  .brand-logo {
+    font-size: 1.2rem;
+    letter-spacing: 0.1em;
+  }
+
+  .brand-tagline {
+    font-size: 0.75rem;
+    letter-spacing: 0.06em;
+  }
+
+   .hero {
+    min-height: 100vh;
+    overflow: hidden;
+  }
+  .hero-overlay {
+     justify-content: flex-start;
+    padding-top: 3rem;
+  }
+  .hero::before {
+    background-position: 90% 80%;
+    background-size: cover;
+  }
+ .signup-form {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .signup-form input,
+   .signup-form button {
+    width: 100%;
+  }
+
+  .launch-label {
+    letter-spacing: 0.08em;
+     margin-bottom: 0.3em;
+  }
+   
+  .brand-description p {
+    padding: 0 1rem;
+  }
+}

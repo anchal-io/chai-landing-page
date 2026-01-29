@@ -9,7 +9,7 @@ const brandLogo = document.createElement('h1');
 brandLogo.textContent = 'Chai Culture';
 brandLogo.className = 'brand-logo';
 
-const brandTagline = document.createElement('h1');
+const brandTagline = document.createElement('h2');
 brandTagline.textContent = 'Brew the Royal Tradition';
 brandTagline.className = 'brand-tagline';
 
@@ -42,6 +42,10 @@ signupForm.append(emailInput, submitBtn);
 heroOverlay.append(launchLabel, signupForm);
 heroSection.append(heroOverlay);
 
+signupForm.addEventListener('submit', (e) => {
+  e.preventDefault();
+});
+
 //Brand description
 const descriptionSection = document.createElement('section');
 descriptionSection.className = 'brand-description';
@@ -53,7 +57,7 @@ descriptionText.textContent =
 descriptionSection.appendChild(descriptionText);
 
 //Social icons section 
-const socialSection = document.createElement('section');
+const socialSection = document.createElement('nav');
 socialSection.className = 'social-icons';
 
 const icons = [{
