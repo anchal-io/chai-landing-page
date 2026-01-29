@@ -54,7 +54,7 @@ const descriptionText = document.createElement('p');
 descriptionText.textContent =
   'Chai Culture brings the royal tradition of Indian chai to modern workplaces, blending heritage, warmth, and premium taste.';
 
-descriptionSection.appendChild(descriptionText);
+descriptionSection.append(descriptionText);
 
 //Social icons section 
 const socialSection = document.createElement('nav');
@@ -80,8 +80,8 @@ icons.forEach((icon) => {
   img.style.width = '28px'; 
   img.style.height = '28px';
 
-    a.appendChild(img);
-    socialSection.appendChild(a);
+    a.append(img);
+    socialSection.append(a);
 });
 
 root.append(brandBar, heroSection, descriptionSection, socialSection);
